@@ -120,10 +120,6 @@ Siempre estoy abierto a nuevas oportunidades y colaboraciones. ¡Hablemos y cons
 				<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="C logo" />
 				<p>C</p>
 			</td>
-			<td align="center">
-				<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" alt="C# logo" />
-				<p>C#</p>
-			</td>
 		</tr>
 	</table>
 </div>
