@@ -14,6 +14,7 @@
     <img src="https://img.shields.io/badge/Portfolio-adrianescribano.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <img src="https://img.shields.io/badge/Open_to_Work-Madrid_%7C_Remoto-2ea043?style=for-the-badge&logo=github&logoColor=white" alt="Open to work — Madrid / remoto" />
+  <img src="https://komarev.com/ghpvc/?username=adrian-9559&label=Visitas%20al%20perfil&color=1f6feb&style=for-the-badge" alt="Visitas al perfil" />
 </p>
 
 <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" alt="Animación de programación" width="420" />
@@ -56,6 +57,14 @@ Sitio web corporativo bilingüe (ES/EN) para un estudio capilar premium en Polan
 
 ## 🛠 Tecnologías
 
+<div align="center">
+
+**Mi stack favorito**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,nodejs,supabase,docker,git,github&theme=dark" alt="Stack favorito: React, Next.js, TypeScript, Node.js, Supabase, Docker, Git y GitHub" />
+
+</div>
+
 **Frontend**
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
@@ -97,6 +106,29 @@ Sitio web corporativo bilingüe (ES/EN) para un estudio capilar premium en Polan
 
 ---
 
+## 🎯 En qué estoy ahora · Objetivos 2026
+
+- 🎓 Completando mi camino en **42 Madrid** tras cerrar el tronco común con ft_transcendence.
+- 🛠️ Construyendo **proyectos personales** y puliendo los que ya están en producción.
+- ✍️ Publicando contenido tech en **LinkedIn**: una publicación cada 2 días y el top 5 de noticias de la semana cada domingo.
+- 💼 Buscando mi primera oportunidad como desarrollador **junior full stack / front-end / móvil** en Madrid o en remoto.
+- 🇬🇧 Mejorando mi **inglés** paso a paso.
+
+> «Primero haz que funcione, luego haz que funcione bien, y después haz que funcione rápido.»
+
+## 🌍 Idiomas
+
+- 🇪🇸 **Español** — nativo.
+- 🇬🇧 **Inglés** — competencia básica limitada, en mejora constante.
+
+## ⚡ Fuera del código
+
+- 🎾 **Pádel** y 🥾 **senderismo** para desconectar.
+- 🌱 Interés por el **código abierto** y por contribuir a proyectos de la comunidad.
+- 🧩 Retos de programación para mantener la cabeza afilada.
+
+---
+
 ## 🔥 Mis estadísticas
 
 <div align="center">
@@ -114,6 +146,17 @@ Sitio web corporativo bilingüe (ES/EN) para un estudio capilar premium en Polan
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8957e5,50:1f6feb,100:0d1117&height=120&section=footer" alt="" width="100%" />
 
-**¿Hablamos?** [LinkedIn](https://www.linkedin.com/in/adrian-escribano-perez/) · [Portfolio](https://adrianescribano.vercel.app)
+## 📫 Contacto
+
+¿Tienes una oportunidad, un proyecto o simplemente quieres hablar de código? Escríbeme por LinkedIn o echa un vistazo a mi portfolio.
+
+<p>
+  <a href="https://www.linkedin.com/in/adrian-escribano-perez/">
+    <img src="https://img.shields.io/badge/LinkedIn-Escr%C3%ADbeme-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Escríbeme en LinkedIn" />
+  </a>
+  <a href="https://adrianescribano.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-adrianescribano.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+</p>
 
 </div>
